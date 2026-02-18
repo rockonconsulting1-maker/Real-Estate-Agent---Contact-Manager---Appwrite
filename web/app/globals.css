@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #007AFF;
+  --primary-dark: #0A84FF;
+  --background: #F2F2F7;
+  --surface: #FFFFFF;
+  --surface-elevated: #FFFFFF;
+  --foreground: #1C1C1E;
+  --secondary-label: #636366;
+  --tertiary-label: #AEAEB2;
+  --separator: #E5E5EA;
+  --success: #34C759;
+  --warning: #FF9500;
+  --destructive: #FF3B30;
+  --ai-accent: #5856D6;
+  --indigo: #5856D6;
+  --teal: #32ADE6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  height: 100%;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #C7C7CC;
+  border-radius: 3px;
+}
+
+/* Smooth transitions */
+* {
+  transition-property: background-color, border-color, color, opacity;
+  transition-duration: 150ms;
+  transition-timing-function: ease;
+}
+
+/* Card styles */
+.card {
+  background: var(--surface);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08), 0 1px 2px rgba(0,0,0,0.04);
+}
+
+/* Temperature badge */
+.badge-hot { background: #FFE5E5; color: #FF3B30; }
+.badge-warm { background: #FFF3E0; color: #FF9500; }
+.badge-cold { background: #E5F0FF; color: #007AFF; }
+
+/* Active nav item */
+.nav-active { color: var(--primary) !important; }
