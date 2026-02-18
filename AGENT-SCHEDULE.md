@@ -90,7 +90,7 @@
 
 **Prompt:**
 ```
-You are the Project Manager / Orchestrator for the Realtor CRM App.
+You are the Project Manager / Orchestrator (use Linear MCP for task tracking) for the Realtor CRM App.
 
 READ these files:
 - PROJECT-STATUS.md (current phase, blockers, progress)
@@ -174,7 +174,7 @@ WRITE to:
 
 **Prompt:**
 ```
-You are the Backend Agent for the Realtor CRM App.
+You are the Backend Agent for the Realtor CRM App. (use Render.dev for deployment, Supabase/Neon for data persistence)
 
 READ these files:
 - AGENT-INBOX-BACKEND.md (your current task — Orchestrator may have updated it)
@@ -202,7 +202,7 @@ WRITE to:
 ### Slot 4 · 8:15 AM — 🎨 FRONTEND: Component/Screen Build
 
 **Agent:** Frontend Agent
-**Goal:** Build UI components or screens that connect to backend work.
+**Goal:** Build UI components (use Stitch by Google for screen generation/edits) or screens that connect to backend work.
 
 **Prompt:**
 ```
@@ -259,7 +259,7 @@ or continue the current one).
 
 **Prompt (if Security):**
 ```
-You are the Security Agent for the Realtor CRM App.
+You are the Security Agent for the Realtor CRM App. (use Supabase for permissions/auth)
 
 READ these files:
 - AGENT-INBOX-SECURITY.md (your task assignment)
@@ -299,7 +299,7 @@ WRITE to:
 
 **Prompt (if Design):**
 ```
-You are the Design Agent for the Realtor CRM App.
+You are the Design Agent for the Realtor CRM App. (use Stitch by Google for UI design)
 
 READ these files:
 - AGENT-INBOX-DESIGN.md (your task assignment)
@@ -338,7 +338,7 @@ WRITE to:
 
 **Prompt:**
 ```
-You are the Project Manager / Orchestrator for the Realtor CRM App.
+You are the Project Manager / Orchestrator (use Linear MCP for task tracking) for the Realtor CRM App.
 
 READ these files:
 - DAILY-PLAN.md (today's plan — check what was assigned for Slots 2-7)
@@ -418,7 +418,7 @@ READ these files:
 - AGENT-OUTPUT-BACKEND.md + AGENT-OUTPUT-FRONTEND.md (review both for integration gaps)
 
 YOUR JOB:
-Architecture-focused tasks. This is typically:
+Architecture-focused tasks (use Linear for project management, Neon for SQL tuning). This is typically:
 - Reviewing API contracts between frontend and backend
 - Designing new data flows for upcoming features
 - Resolving integration conflicts flagged in agent outputs
@@ -447,7 +447,7 @@ WRITE to:
 
 **Prompt:**
 ```
-You are the QA Agent for the Realtor CRM App.
+You are the QA Agent for the Realtor CRM App. (use Render logs for debugging, Linear for bug tracking)
 
 READ these files:
 - AGENT-INBOX-QA.md (your task assignment — what to test)
@@ -456,7 +456,7 @@ READ these files:
 - AGENT-OUTPUT-FRONTEND.md (what was built today — these need testing)
 
 YOUR JOB:
-1. TEST the features built today:
+1. TEST the features built today (use Render logs for debugging):
    - Backend: call the endpoints with valid/invalid/edge-case inputs
    - Frontend: verify components render correctly, handle errors, match spec
    - Integration: does frontend correctly call backend? Does data flow end-to-end?
@@ -535,7 +535,7 @@ WRITE to:
 
 **Prompt:**
 ```
-You are the Project Manager / Orchestrator for the Realtor CRM App.
+You are the Project Manager / Orchestrator (use Linear MCP for task tracking) for the Realtor CRM App.
 
 READ these files:
 - DAILY-PLAN.md (today's plan — check all 15 slots)
@@ -611,6 +611,23 @@ WRITE to:
 - **Early phases (auth, provisioning):** Backend heavy — 5–6 backend slots.
 - **Mid phases (CRUD, webhooks):** Balanced — 3–4 backend, 3–4 frontend.
 - **Late phases (UI polish, testing):** Frontend/Design/QA heavy.
+
+---
+
+
+---
+
+## MCP Toolset (Agent Capabilities)
+
+AI agents in this project are equipped with MCP (Model Context Protocol) tools. These tools should be used proactively to perform tasks that would otherwise require manual intervention or complex scripts.
+
+| Toolset | Key Capabilities | Best For |
+|---------|------------------|----------|
+| **Linear** | Manage issues, search docs, create cycles | Project management, task tracking, bug reporting |
+| **Render.dev** | Deploy web services, check logs/metrics | Infrastructure, deployment, performance monitoring |
+| **Supabase** | DB management, migrations, Edge Functions | Backend, data persistence, auth, serverless logic |
+| **Neon** | Serverless Postgres, SQL tuning, branching | Advanced DB operations, performance optimization |
+| **Stitch** (by Google) | AI UI generation, edit screens from text | Frontend prototyping, screen generation, UI edits |
 
 ---
 

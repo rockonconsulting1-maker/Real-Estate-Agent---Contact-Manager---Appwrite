@@ -5,6 +5,20 @@
 
 ---
 
+## Phase 0: Project Management & Tooling
+
+### 0.1 Linear Setup
+- [ ] Create Linear workspace and team
+- [ ] Import tasks from TASKS.md into Linear issues
+- [ ] Configure cycles and milestones
+- [ ] AI Agents to use `linear_*` tools for tracking and updates
+
+### 0.2 MCP Integration
+- [ ] AI Agents to verify access to all MCP toolsets (Linear, Render, Supabase, Neon, Stitch)
+- [ ] Document service IDs and workspace settings in relevant .md files
+
+---
+
 ## Phase 1: Auth & Token Infrastructure
 
 ### 1.1 GHL Marketplace App Setup
