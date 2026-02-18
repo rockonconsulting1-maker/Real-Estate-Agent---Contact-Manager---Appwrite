@@ -700,3 +700,21 @@ For Apps Script: store all above in Script Properties (PropertiesService.getScri
 | Conversations | api-conversations | Conversations, Messages | GHL Messages |
 | Dashboard | api-dashboard | Contacts, Opps, Tasks | Read-only |
 | Search | api-search | Contacts, Opps, Custom Objects | Read-only |
+
+---
+
+## 13. Supplementary Backend Infrastructure (AI Agent Managed)
+
+AI agents have MCP setup for additional backend services to enhance scalability and performance.
+
+### Render.dev
+- Used for hosting specialized backend microservices that exceed Apps Script's 6-minute timeout or memory limits.
+- Agents can manage services, monitor logs, and check performance metrics via the `render_*` MCP tools.
+
+### Supabase
+- Used for advanced relational data requirements, real-time subscriptions, and complex Row Level Security (RLS).
+- Agents can manage databases, run SQL migrations, and deploy Edge Functions via the `supabase_*` MCP tools.
+
+### Neon
+- Used for serverless Postgres with advanced branching and SQL tuning capabilities.
+- Agents can optimize query performance and manage database branches for safe development via the `neon_*` MCP tools.

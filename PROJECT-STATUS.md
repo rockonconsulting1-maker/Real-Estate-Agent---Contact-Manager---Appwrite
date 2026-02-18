@@ -25,6 +25,7 @@ _No blockers._
 ## What's Next
 
 Priority tasks for first Orchestrator planning session (Slot 1):
+0. Set up Linear workspace and MCP integrations (TASKS.md §0.1-0.2)
 1. Register GHL Marketplace App (TASKS.md §1.1)
 2. Set up Appwrite project with all collections and buckets (TASKS.md §1.2)
 3. Build OAuth callback handler (TASKS.md §1.3)
@@ -35,6 +36,7 @@ Priority tasks for first Orchestrator planning session (Slot 1):
 
 | Phase | Name | Status | Dependency |
 |-------|------|--------|------------|
+| 0 | Project Management & Tooling | **IN PROGRESS** | — |
 | 1 | Auth & Token Infrastructure | **NOT STARTED** | — |
 | 2 | Provisioning & Core CRM | Not Started | Phase 1 |
 | 3 | Webhooks & Realtime | Not Started | Phase 2 |
@@ -45,7 +47,9 @@ Priority tasks for first Orchestrator planning session (Slot 1):
 
 ## Architecture Decisions Log
 
-_No decisions yet._
+| Decision | Date | Rationale |
+|----------|------|-----------|
+| **AI Agent MCP Integration** | 2025-05-15 | Leverage specialized tools for project management (Linear), infrastructure (Render), backend (Supabase/Neon), and UI design (Stitch) to accelerate development and improve consistency. |
 
 ## Risk Register
 

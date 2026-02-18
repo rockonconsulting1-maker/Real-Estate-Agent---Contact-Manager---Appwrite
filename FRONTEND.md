@@ -538,3 +538,17 @@ User Action
 - Semantic system colors throughout (systemBackground, label, secondaryLabel, separator).
 - Cards: `#2C2C2E` on `#1C1C1E`. Shadows → 1pt `#38383A` borders.
 - AI Orb glows brighter. Notes Editor: optional "Warm" dark (`#1E1B18` background).
+
+---
+
+## 9. AI-Assisted Frontend Development (Stitch by Google)
+
+AI agents have access to the **Stitch by Google** MCP toolset to accelerate frontend development and UI consistency.
+
+### Capabilities
+- **Screen Generation:** Agents can generate entire page screens from natural language descriptions using `stitch_generate_screen_from_text`.
+- **UI Edits:** Existing screens can be modified or updated using `stitch_edit_screens` to ensure alignment with design specifications.
+- **Variant Generation:** Multiple design variants can be generated using `stitch_generate_variants` for A/B testing or design exploration.
+
+### Workflow
+When building new UI components or screens, agents should first check if a Stitch prototype can be generated to serve as a baseline, then refine the code to match the project's React Native / Next.js architecture.

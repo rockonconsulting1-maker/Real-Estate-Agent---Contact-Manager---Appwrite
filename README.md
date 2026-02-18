@@ -29,6 +29,24 @@ Realtor CRM is a multi-tenant application where each user (realtor/agent) connec
 
 ---
 
+## AI Agent Infrastructure
+
+AI agents working on this repository have access to a suite of MCP (Model Context Protocol) tools to assist in development, project management, and UI design.
+
+### Available MCP Tools
+
+| Platform | Purpose | Tools |
+|----------|---------|-------|
+| **Linear** | Project Management | `linear_*` (Manage issues, cycles, teams) |
+| **Render.dev** | Cloud Infrastructure | `render_*` (Manage services, deploys, logs, metrics) |
+| **Supabase** | Backend/Database | `supabase_*` (Manage databases, SQL, Edge Functions) |
+| **Neon** | Serverless Postgres | `neon_*` (Manage projects, branches, SQL tuning) |
+| **Stitch** (by Google) | UI Generation | `stitch_*` (Generate screens from text, edit UI) |
+
+Agents should proactively use these tools for tasks such as tracking progress in Linear, deploying to Render, or generating UI components with Stitch.
+
+---
+
 ## Architecture
 
 ```
